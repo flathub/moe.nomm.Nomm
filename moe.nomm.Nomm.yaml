@@ -74,8 +74,8 @@ modules:
     sources:
       - type: archive
         archive-type: tar-gzip
-        url: https://api.github.com/repos/NOMM-Team/nomm-app/tarball/0.15.2
-        sha256: ff88cebfd08f449462113a3feee5013e3c2db1b37f050b2bea8b4f365e2b3c8f
+        url: https://api.github.com/repos/NOMM-Team/nomm-app/tarball/0.16.0
+        sha256: a33322325c50cd02ca46aae70d11e4d9fd01ba53b7c129116b9d639b5ddbb519
         x-checker-data:
           type: json
           url: https://api.github.com/repos/nomm-team/nomm-app/releases/latest
